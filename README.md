@@ -9,7 +9,7 @@
 ![OLS](https://img.shields.io/badge/OLS%20Regression-F7E6D5?style=for-the-badge)
 ![NHGIS](https://img.shields.io/badge/NHGIS%20Data-EAE2F5?style=for-the-badge)
 
-**ECON 355 · Regression Analysis · Gonzaga University · Fall 2025**
+**Gonzaga University · Fall 2025**
 
 [📊 See charts](#-a-peek-at-the-data) · [📑 Research notes](RESEARCH_NOTES.md) · [📂 Explore dataset](data/spokane_nhgis_tracts.csv)
 
