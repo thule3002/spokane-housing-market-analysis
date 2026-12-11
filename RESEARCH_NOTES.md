@@ -60,8 +60,8 @@ These are **observational correlations, not causal effects**. The housing-value 
 ### Materials recovered
 
 - Original raw data: [spokane_nhgis_tracts.csv](data/spokane_nhgis_tracts.csv)
-- Original written regression report: [Google Drive document](https://docs.google.com/document/d/1I-hH_N9HxyDB_dLKyzXG8BLry7Kwh47ZyPmXHAI8xFc/edit)
-- Original PDF report and slide deck were supplied for reference, but their PDF binaries are not included in this repository.
+- Original written regression report: [Spokane-Housing-Regression-Report.pdf](Spokane-Housing-Regression-Report.pdf)
+- The original slide deck is not included in this repository.
 - Original R script is unavailable. The charts in the repository were newly generated from the recovered CSV and are labeled as such.
 
 ## Chart information

@@ -11,7 +11,7 @@
 
 **Gonzaga University · Fall 2025**
 
-[📊 See charts](#-a-peek-at-the-data) · [📑 Research notes](RESEARCH_NOTES.md) · [📂 Explore dataset](data/spokane_nhgis_tracts.csv)
+[📊 See charts](#-a-peek-at-the-data) · [📑 Research notes](RESEARCH_NOTES.md) · [📝 Regression report (PDF)](Spokane-Housing-Regression-Report.pdf) · [📂 Explore dataset](data/spokane_nhgis_tracts.csv)
 
 </div>
 
@@ -91,7 +91,7 @@ The **full sample contains 128 tracts** after excluding two records with zero me
 | [📑 Research notes](RESEARCH_NOTES.md) | Original model specifications, results, and important limitations |
 | [🖼️ Housing-price visualization](assets/housing-scatter.svg) | Chart newly generated from the recovered data |
 | [📊 Model comparison graphic](assets/model-results.svg) | Visualization of original regression results |
-| [📝 2025 regression write-up](https://docs.google.com/document/d/1I-hH_N9HxyDB_dLKyzXG8BLry7Kwh47ZyPmXHAI8xFc/edit) | Original academic write-up (Google Drive) |
+| [📝 2025 regression report (PDF)](Spokane-Housing-Regression-Report.pdf) | Original academic write-up with the full regression table |
 
 > **Code availability:** The original R script was not retained, so I have not included or presented a replacement as the original. The dataset, model specifications, and reported statistical results are documented for review.
 
