@@ -105,6 +105,6 @@ This project helped me connect **econometrics, data analysis, and a real communi
 
 **Made with curiosity, data, and a little Spokane pride. 🏡💚**
 
-[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Enigma 2.0 Portfolio](https://github.com/thule3002/enigma-portfolio-optimization) · [Costco WACC](https://github.com/thule3002/costco-wacc-analysis) · [Back to my GitHub](https://github.com/thule3002)
+[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Enigma 2.0 Portfolio](https://github.com/thule3002/enigma-portfolio-optimization) · [Costco WACC](https://github.com/thule3002/costco-wacc-analysis) · [Coffee Shop Customer Analysis](https://github.com/thule3002/coffee-shop-customer-analysis) · [Charles Book Club](https://github.com/thule3002/charles-book-club-classification) · [Back to my GitHub](https://github.com/thule3002)
 
 </div>
